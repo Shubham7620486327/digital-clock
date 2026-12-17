@@ -1,0 +1,38 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #171b2b;
+  font-family: Arial;
+    background-attachment: scroll;
+
+}
+
+.clock {
+  width: 350px;
+  margin: 150px auto;
+  padding: 30px;
+  text-align: center;
+  background: #292f45;
+  color: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #000;
+}
+
+h1 {
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 35px;
+  color: #7ee7ff;
+  margin-bottom: 15px;
+}
+
+h3 {
+  font-size: 16px;
+}
